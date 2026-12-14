@@ -48,10 +48,9 @@ repos:
         types_or: [python, pyi]
         require_serial: true
 
-      # zizmor is not a project dependency, so run it as a one-off tool.
       - id: zizmor
         name: zizmor
-        entry: uvx zizmor@1.28.0 --no-progress --fix=all
+        entry: uv run --group dev zizmor --no-progress --fix=all
         language: system
         types: [yaml]
         files: (\.github/(workflows/.*|dependabot\.ya?ml))|(action\.ya?ml)$
